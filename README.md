@@ -18,3 +18,4 @@ Both files are updated by the **Publish release** workflow — please don't edit
 
 - [`animesekai.json`](https://raw.githubusercontent.com/ozipoetra/SekaiApp/main/animesekai.json) — the update feed. The app checks it on launch; when it names a newer version, the app offers the update and links to the release page.
 - [`sponsor.json`](https://raw.githubusercontent.com/ozipoetra/SekaiApp/main/sponsor.json) — the in-app support prompt (title, message, and link buttons).
+- [`status.json`](https://raw.githubusercontent.com/ozipoetra/SekaiApp/main/status.json) — per-provider status messages. Set a provider's `status` to `warning` or `down` and write a `message` to show a banner for that provider in the app; `ok` (or an empty message) shows nothing. Edited by hand.
