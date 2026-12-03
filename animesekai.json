@@ -1,18 +1,14 @@
 {
   "app": "sekai",
-  "version": "1.4.2",
-  "versionCode": 1004002,
-  "notesUrl": "https://github.com/ozipoetra/SekaiApp/releases/tag/v1.4.2",
+  "version": "1.4.3",
+  "versionCode": 1004003,
+  "notesUrl": "https://github.com/ozipoetra/SekaiApp/releases/tag/v1.4.3",
   "mandatory": true,
-  "publishedAt": "2026-11-26",
+  "publishedAt": "2026-12-03",
   "changelog": [
-    "Kartu favorit Komiku diseragamkan dengan kartu video",
-    "Riwayat komik: progres seri X/Y chapter",
-    "Perbaikan hitungan unduhan di Pengaturan (unduhan manga kini terhitung)",
-    "Backdrop TMDB di carousel Beranda kini cocok dengan halaman detail",
-    "Backdrop carousel Beranda lebih akurat (pencarian web TMDB)",
-    "Jumlah tontonan di carousel Beranda dihilangkan",
-    "Sponsor kini tampil setiap 4 jam",
-    "Latar modal pembaruan kini blur"
+    "Sumber Lokalan Kuronime kembali bisa diputar",
+    "Pemilih sumber video sekarang menu dropdown di semua provider",
+    "Katalog dan poster Oppa diperbaiki",
+    "Pengumuman status provider tampil sebagai modal"
   ]
 }
