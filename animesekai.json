@@ -1,14 +1,16 @@
 {
   "app": "sekai",
-  "version": "1.4.3",
-  "versionCode": 1004003,
-  "notesUrl": "https://github.com/ozipoetra/SekaiApp/releases/tag/v1.4.3",
+  "version": "1.4.4",
+  "versionCode": 1004004,
+  "notesUrl": "https://github.com/ozipoetra/SekaiApp/releases/tag/v1.4.4",
   "mandatory": true,
-  "publishedAt": "2026-12-03",
+  "publishedAt": "2026-12-04",
   "changelog": [
-    "Sumber Lokalan Kuronime kembali bisa diputar",
-    "Pemilih sumber video sekarang menu dropdown di semua provider",
-    "Katalog dan poster Oppa diperbaiki",
-    "Pengumuman status provider tampil sebagai modal"
+    "Pemutar video baru dengan menu kualitas + Auto",
+    "Hydrax bisa diputar lagi, termasuk lanjut menonton",
+    "Autoplay dan indikator buffering saat video dimulai",
+    "Dukungan navigasi remote TV di pemutar video",
+    "Dropdown provider dan sumber video bergaya kaca dengan badge status",
+    "Modal status provider kini selalu tampil selama status aktif"
   ]
 }
