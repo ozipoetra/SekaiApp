@@ -1,16 +1,16 @@
 {
   "app": "sekai",
-  "version": "1.4.4",
-  "versionCode": 1004004,
-  "notesUrl": "https://github.com/ozipoetra/SekaiApp/releases/tag/v1.4.4",
+  "version": "1.4.5",
+  "versionCode": 1004005,
+  "notesUrl": "https://github.com/ozipoetra/SekaiApp/releases/tag/v1.4.5",
   "mandatory": true,
-  "publishedAt": "2026-12-04",
+  "publishedAt": "2026-12-05",
   "changelog": [
-    "Pemutar video baru dengan menu kualitas + Auto",
-    "Hydrax bisa diputar lagi, termasuk lanjut menonton",
-    "Autoplay dan indikator buffering saat video dimulai",
-    "Dukungan navigasi remote TV di pemutar video",
-    "Dropdown provider dan sumber video bergaya kaca dengan badge status",
-    "Modal status provider kini selalu tampil selama status aktif"
+    "Kuronime diperbarui mengikuti situs barunya — video bisa diputar lagi (VIP Player & Blogger)",
+    "VIP Player jadi sumber video default",
+    "Beranda mengikuti homepage Kuronime: Rilisan Baru, Baru Ditambahkan, Baru Tamat, Anime Teratas",
+    "Jelajahi: pagination & filter diperbaiki",
+    "Pencocokan TMDB diperbaiki — lebih banyak sampul & still episode yang cocok",
+    "Jumlah tontonan Kuronime dihapus"
   ]
 }
