@@ -1,1 +1,1 @@
-{"providers":{"animexin":{"message":"","status":"ok"},"komiku":{"message":"","status":"ok"},"kuronime":{"status":"warning","message":"Sumber video Kuronime masih dalam pemeliharaan, jadi mungkin tidak selalu bisa diputar. Silakan coba lagi nanti atau gunakan provider lain untuk sementara."},"oppa":{"message":"","status":"ok"}}}
+{"providers":{"animexin":{"message":"","status":"ok"},"komiku":{"message":"","status":"ok"},"kuronime":{"status":"ok","message":""},"oppa":{"message":"","status":"ok"}}}
