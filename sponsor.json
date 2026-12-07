@@ -1,21 +1,14 @@
 {
   "app": "sekai",
   "enabled": true,
-  "id": "2026-11-wa",
+  "id": "2026-12-banner",
   "title": "Dukung Sekai",
   "message": "Sekai gratis, tanpa iklan — dibuat dan dirawat oleh satu orang di waktu luangnya. Kalau Sekai bikin waktu nontonmu makin seru, pertimbangkan untuk mendukung pengembangannya supaya Sekai terus jadi lebih baik.",
+  "image": "https://raw.githubusercontent.com/ozipoetra/SekaiApp/main/sponsor-banner.jpg",
   "buttons": [
     {
       "label": "WhatsApp",
       "url": "https://wa.me/6283126184340"
-    },
-    {
-      "label": "GitHub",
-      "url": "https://github.com/ozipoetra"
-    },
-    {
-      "label": "Facebook",
-      "url": "https://fb.me/ozip.cf"
     }
   ],
   "cooldown": 14400
