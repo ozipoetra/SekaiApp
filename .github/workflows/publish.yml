@@ -187,7 +187,7 @@ jobs:
           VCODE="${{ needs.precheck.outputs.version_code }}"
           MANDATORY="${{ inputs.mandatory }}"
           TODAY=$(date +%F)
-          NOTES_URL="https://github.com/ozipoetra/SekaiApp/releases/tag/v${V}"
+          NOTES_URL="https://sekai.ozip.my.id"
           CHANGELOG_JSON=$(printf '%s' "$CHANGELOG_INPUT" | jq -Rs 'split("\n") | map(gsub("^\\s+|\\s+$"; "")) | map(select(length > 0))')
           if [ "$CHANGELOG_JSON" = "[]" ]; then CHANGELOG_JSON='["Bug fixes and improvements."]'; fi
           cd data-repo
