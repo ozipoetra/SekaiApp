@@ -1,14 +1,15 @@
 {
-    "app": "sekai",
-    "version": "1.4.7",
-    "versionCode": 1004007,
-    "notesUrl": "https://sekai.ozip.my.id",
-    "mandatory": true,
-    "publishedAt": "2026-12-07",
-    "changelog": [
-        "Unduhan Kuronime kembali lewat VIP Player, hingga 1080p",
-        "Browse Kuronime: urutan Default, Pembaruan Terbaru & Populer, plus filter Musim dan Tahun",
-        "Modal sponsor kini tampil dengan banner",
-        "Perbaikan tampilan untuk layar kecil dan DPI rendah"
-    ]
+  "app": "sekai",
+  "version": "1.4.8",
+  "versionCode": 1004008,
+  "notesUrl": "https://sekai.ozip.my.id",
+  "mandatory": true,
+  "publishedAt": "2026-12-07",
+  "changelog": [
+    "Unduhan Kuronime kembali lewat VIP Player, hingga 1080p",
+    "Browse Kuronime: urutan Default, Pembaruan Terbaru & Populer, plus filter Musim dan Tahun",
+    "Modal sponsor kini tampil dengan banner",
+    "Perbaikan tampilan untuk layar kecil dan DPI rendah",
+    "Status bar dan tombol navigasi kini selalu gelap mengikuti tema aplikasi"
+  ]
 }
