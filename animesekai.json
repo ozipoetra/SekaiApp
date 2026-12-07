@@ -1,11 +1,14 @@
 {
   "app": "sekai",
-  "version": "1.4.6",
-  "versionCode": 1004006,
-  "notesUrl": "https://github.com/ozipoetra/SekaiApp/releases/tag/v1.4.6",
+  "version": "1.4.7",
+  "versionCode": 1004007,
+  "notesUrl": "https://github.com/ozipoetra/SekaiApp/releases/tag/v1.4.7",
   "mandatory": true,
-  "publishedAt": "2026-12-05",
+  "publishedAt": "2026-12-07",
   "changelog": [
-    "Perbaikan pencocokan TMDB — sampul & still episode tidak lagi tertukar ke film/serial lain yang berjudul mirip"
+    "Unduhan Kuronime kembali lewat VIP Player, hingga 1080p",
+    "Browse Kuronime: urutan Default, Pembaruan Terbaru & Populer, plus filter Musim dan Tahun",
+    "Modal sponsor kini tampil dengan banner",
+    "Perbaikan tampilan untuk layar kecil dan DPI rendah"
   ]
 }
