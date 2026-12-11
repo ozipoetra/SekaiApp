@@ -1,15 +1,15 @@
 {
   "app": "sekai",
-  "version": "1.4.8",
-  "versionCode": 1004008,
+  "version": "1.4.9",
+  "versionCode": 1004009,
   "notesUrl": "https://sekai.ozip.my.id",
   "mandatory": true,
-  "publishedAt": "2026-12-07",
+  "publishedAt": "2026-12-11",
   "changelog": [
-    "Unduhan Kuronime kembali lewat VIP Player, hingga 1080p",
-    "Browse Kuronime: urutan Default, Pembaruan Terbaru & Populer, plus filter Musim dan Tahun",
-    "Modal sponsor kini tampil dengan banner",
-    "Perbaikan tampilan untuk layar kecil dan DPI rendah",
-    "Status bar dan tombol navigasi kini selalu gelap mengikuti tema aplikasi"
+    "Mirror Icefile Oppa kini bisa diputar",
+    "Resolusi Icefile dipilih dari menu kualitas player",
+    "Download MP4 Icefile untuk ditonton offline",
+    "Perbaikan Latest Update & pencarian Kuronime",
+    "Jadwal rilis kini dimulai dari hari ini"
   ]
 }
