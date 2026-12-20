@@ -1,15 +1,13 @@
 {
   "app": "sekai",
-  "version": "1.4.9",
-  "versionCode": 1004009,
+  "version": "1.5.0",
+  "versionCode": 1005000,
   "notesUrl": "https://sekai.ozip.my.id",
   "mandatory": true,
-  "publishedAt": "2026-12-11",
+  "publishedAt": "2026-12-20",
   "changelog": [
-    "Mirror Icefile Oppa kini bisa diputar",
-    "Resolusi Icefile dipilih dari menu kualitas player",
-    "Download MP4 Icefile untuk ditonton offline",
-    "Perbaikan Latest Update & pencarian Kuronime",
-    "Jadwal rilis kini dimulai dari hari ini"
+    "Oppa Icefile bisa diputar lagi (protokol baru)",
+    "Domain Oppa pindah ke v3.oppadrama.cc",
+    "Label jam jadwal diperbaiki (WIB)"
   ]
 }
