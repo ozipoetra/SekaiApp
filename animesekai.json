@@ -1,13 +1,16 @@
 {
   "app": "sekai",
-  "version": "1.5.0",
-  "versionCode": 1005000,
+  "version": "1.5.1",
+  "versionCode": 1005001,
   "notesUrl": "https://sekai.ozip.my.id",
   "mandatory": true,
-  "publishedAt": "2026-12-20",
+  "publishedAt": "2026-12-23",
   "changelog": [
-    "Oppa Icefile bisa diputar lagi (protokol baru)",
-    "Domain Oppa pindah ke v3.oppadrama.cc",
-    "Label jam jadwal diperbaiki (WIB)"
+    "Kuronime: urutan Browse baru (terbaru, terlama, paling banyak/sedikit dilihat)",
+    "Kuronime: Latest Update memakai poster anime, bukan frame episode",
+    "Kuronime: section beranda berisi 20 judul dari katalog dan dimuat saat terlihat",
+    "Kuronime: Lihat Semua section beranda membuka Browse sesuai urutannya",
+    "Jadwal: hari kosong tidak lagi membuat besok ditandai hari ini",
+    "AnimeXin: episode yang hilang dari daftar kini muncul kembali"
   ]
 }
